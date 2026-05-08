@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509002030MI1NXH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509002030BUV1AB</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>El otoño</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Aprendemos, sentimos y creamos con tecnología</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana Laura Mediavilla</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El centro de interés es el otoño como estación del año, centrado en los cambios que se producen en la naturaleza del entorno cercano del alumnado.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778278615176</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>481eecc9-8016-4462-bf21-97b1582ce35d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>481eecc9-8016-4462-bf21-97b1582ce35d</odePageId>
+      <odeBlockId>block-1778102444454-6f89x4yd8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>481eecc9-8016-4462-bf21-97b1582ce35d</odePageId>
+          <odeBlockId>block-1778102444454-6f89x4yd8</odeBlockId>
+          <odeIdeviceId>idevice-1778102444446-oq5pymtc0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>“Exploradores del otoño: aprendemos, sentimos y creamos con tecnología”</p>
+<p>CENTRO DE INTERÉS O TEMÁTICA<br />El centro de interés es el otoño como estación del año, centrado en los cambios que se producen en la naturaleza del entorno cercano del alumnado.</p>
+<p>Se trabajarán elementos como:</p>
+<p>Cambios en el color y caída de las hojas<br />Frutos propios de la estación (castañas, bellotas, etc.)<br />Cambios climáticos (lluvia, viento, temperaturas)<br />Transformaciones en el paisaje del entorno escolar<br />Este tema resulta cercano, significativo y motivador para el alumnado de Educación Infantil, ya que forma parte de su experiencia cotidiana y permite partir de la observación directa del entorno.</p>
+<p>NIVEL EDUCATIVO</p>
+<p>El proyecto está dirigido al segundo ciclo de Educación Infantil, concretamente al aula de 5 años.</p>
+<p>En este nivel, el alumnado se encuentra en una etapa de desarrollo en la que:</p>
+<p>La curiosidad y la exploración del entorno son fundamentales para el aprendizaje.<br />Predomina el pensamiento concreto y la necesidad de experiencias manipulativas.<br />Se favorece el aprendizaje a través del juego, la experimentación y la interacción social.<br />Por ello, esta situación de aprendizaje se adapta a sus características evolutivas, cognitivas y emocionales.</p>
+<p>TEMPORALIZACIÓN APROXIMADA</p>
+<p>La duración estimada del proyecto es de 3 semanas (aproximadamente 15 días lectivos).</p>
+<p>Durante este periodo se desarrollarán actividades progresivas organizadas en tres fases:</p>
+<p>Fase inicial: exploración del entorno y activación de conocimientos previos.<br />Fase de desarrollo: experimentación, actividades manipulativas y uso de herramientas digitales.<br />Fase final: elaboración del producto final y puesta en común del aprendizaje.<br />Esta temporalización permite una progresión lógica del aprendizaje y la consolidación de los contenidos trabajados.</p>
+<p>ÁREAS IMPLICADAS</p>
+<p>El proyecto tiene un enfoque globalizado propio de la etapa de Infantil e integra las siguientes áreas:</p>
+<p>Conocimiento del entorno: observación, exploración y comprensión de los cambios en la naturaleza.<br />Lenguajes: comunicación y representación: expresión oral, artística, corporal y digital.<br />Creciendo en armonía: trabajo cooperativo, respeto por el entorno y participación activa.<br />Competencia digital (transversal): uso guiado y funcional de dispositivos digitales para la creación de contenidos sencillos.<br />Este enfoque permite un aprendizaje competencial, significativo e interdisciplinar.</p>
+<p>IDIOMA</p>
+<p>El idioma vehicular del proyecto será el castellano, favoreciendo la comunicación oral en situaciones de aprendizaje, la expresión de ideas y la interacción entre iguales.</p>
+<p>DESCRIPCIÓN GENERAL DEL PROYECTO</p>
+<p>Este proyecto propone una situación de aprendizaje basada en la exploración del entorno natural durante la estación del otoño.</p>
+<p>El alumnado parte de la observación directa del entorno cercano (patio escolar, jardín o salidas próximas) para identificar los cambios que se producen en la naturaleza.</p>
+<p>A lo largo del proyecto, los niños y niñas:</p>
+<p>Exploran elementos naturales del otoño mediante la manipulación directa.<br />Observan y describen cambios en hojas, colores, clima y paisaje.<br />Expresan sus descubrimientos mediante diferentes lenguajes (oral, artístico, corporal y digital).<br />Utilizan herramientas digitales sencillas como tabletas para fotografiar, grabar sonidos o registrar experiencias.<br />Participan en actividades cooperativas que fomentan la comunicación y el aprendizaje compartido.<br />El proyecto finaliza con la creación de un mural digital del otoño, que recoge evidencias del aprendizaje del alumnado en distintos formatos (imágenes, audios y producciones artísticas).</p>
+<p><br />JUSTIFICACIÓN DIDÁCTICA (BASADA EN LA RUTINA DE PENSAMIENTO 1.1)</p>
+<p>La presente situación de aprendizaje se fundamenta en el análisis previo realizado mediante la rutina de pensamiento de la tarea 1.1, así como en la reflexión sobre una experiencia docente previa relacionada con la implementación de actividades mediadas por herramientas digitales en el aula de Educación Infantil.</p>
+<p>Tras analizar dicha experiencia, se considera que la actuación docente fue adecuada en cuanto a la intención pedagógica y la capacidad de adaptación en el momento, especialmente teniendo en cuenta el contexto en el que se desarrolló: incorporación reciente al cuerpo docente, ejercicio como maestra interina en un centro nuevo y actuación en un grupo no tutorizado previamente. Esta situación implicó una mayor complejidad organizativa y la necesidad de improvisación ante imprevistos.</p>
+<p>En este sentido, aunque se intentó mantener la dinámica de la sesión y resolver las incidencias técnicas surgidas, se reconoce que la falta de previsión de posibles dificultades limitó la continuidad del proceso de enseñanza-aprendizaje. Esta experiencia permitió evidenciar la importancia de una planificación más detallada, especialmente en lo referente al uso de recursos digitales en Educación Infantil, donde la gestión del tiempo y la atención del alumnado son factores clave.</p>
+<p>No obstante, también se valora positivamente la capacidad de respuesta en la situación, ya que fue posible reconducir la actividad sin perder completamente la motivación e interés del alumnado, manteniendo una intervención docente coherente con el contexto.</p>
+<p>A partir de esta reflexión, se concluye la necesidad de anticipar posibles incidencias técnicas y organizativas, así como de diseñar propuestas más flexibles e inclusivas, que reduzcan tiempos de espera y favorezcan la participación activa de todo el grupo. Asimismo, se identifica la conveniencia de combinar recursos digitales con actividades manipulativas o alternativas que garanticen la continuidad del aprendizaje en caso de dificultades técnicas.</p>
+<p>En consecuencia, esta situación de aprendizaje integra el uso de herramientas digitales de forma planificada, funcional y adaptada a la etapa, asegurando su valor pedagógico sin depender exclusivamente de ellas. Se mantiene su utilización por su alto potencial motivador y su capacidad para favorecer la expresión multimodal del alumnado, incorporando al mismo tiempo estrategias de gestión del aula que permitan una mejor organización del proceso educativo.</p>
+<p>Finalmente, esta experiencia ha contribuido al desarrollo de una práctica docente más reflexiva, flexible y consciente de la importancia de la planificación anticipada, la adaptación al contexto real del aula y la atención a la diversidad, elementos fundamentales para garantizar una enseñanza de calidad en la etapa de Educación Infantil.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778102444446-oq5pymtc0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>“Exploradores del otoño: aprendemos, sentimos y creamos con tecnología”</p>\n<p>CENTRO DE INTERÉS O TEMÁTICA<br />El centro de interés es el otoño como estación del año, centrado en los cambios que se producen en la naturaleza del entorno cercano del alumnado.</p>\n<p>Se trabajarán elementos como:</p>\n<p>Cambios en el color y caída de las hojas<br />Frutos propios de la estación (castañas, bellotas, etc.)<br />Cambios climáticos (lluvia, viento, temperaturas)<br />Transformaciones en el paisaje del entorno escolar<br />Este tema resulta cercano, significativo y motivador para el alumnado de Educación Infantil, ya que forma parte de su experiencia cotidiana y permite partir de la observación directa del entorno.</p>\n<p>NIVEL EDUCATIVO</p>\n<p>El proyecto está dirigido al segundo ciclo de Educación Infantil, concretamente al aula de 5 años.</p>\n<p>En este nivel, el alumnado se encuentra en una etapa de desarrollo en la que:</p>\n<p>La curiosidad y la exploración del entorno son fundamentales para el aprendizaje.<br />Predomina el pensamiento concreto y la necesidad de experiencias manipulativas.<br />Se favorece el aprendizaje a través del juego, la experimentación y la interacción social.<br />Por ello, esta situación de aprendizaje se adapta a sus características evolutivas, cognitivas y emocionales.</p>\n<p>TEMPORALIZACIÓN APROXIMADA</p>\n<p>La duración estimada del proyecto es de 3 semanas (aproximadamente 15 días lectivos).</p>\n<p>Durante este periodo se desarrollarán actividades progresivas organizadas en tres fases:</p>\n<p>Fase inicial: exploración del entorno y activación de conocimientos previos.<br />Fase de desarrollo: experimentación, actividades manipulativas y uso de herramientas digitales.<br />Fase final: elaboración del producto final y puesta en común del aprendizaje.<br />Esta temporalización permite una progresión lógica del aprendizaje y la consolidación de los contenidos trabajados.</p>\n<p>ÁREAS IMPLICADAS</p>\n<p>El proyecto tiene un enfoque globalizado propio de la etapa de Infantil e integra las siguientes áreas:</p>\n<p>Conocimiento del entorno: observación, exploración y comprensión de los cambios en la naturaleza.<br />Lenguajes: comunicación y representación: expresión oral, artística, corporal y digital.<br />Creciendo en armonía: trabajo cooperativo, respeto por el entorno y participación activa.<br />Competencia digital (transversal): uso guiado y funcional de dispositivos digitales para la creación de contenidos sencillos.<br />Este enfoque permite un aprendizaje competencial, significativo e interdisciplinar.</p>\n<p>IDIOMA</p>\n<p>El idioma vehicular del proyecto será el castellano, favoreciendo la comunicación oral en situaciones de aprendizaje, la expresión de ideas y la interacción entre iguales.</p>\n<p>DESCRIPCIÓN GENERAL DEL PROYECTO</p>\n<p>Este proyecto propone una situación de aprendizaje basada en la exploración del entorno natural durante la estación del otoño.</p>\n<p>El alumnado parte de la observación directa del entorno cercano (patio escolar, jardín o salidas próximas) para identificar los cambios que se producen en la naturaleza.</p>\n<p>A lo largo del proyecto, los niños y niñas:</p>\n<p>Exploran elementos naturales del otoño mediante la manipulación directa.<br />Observan y describen cambios en hojas, colores, clima y paisaje.<br />Expresan sus descubrimientos mediante diferentes lenguajes (oral, artístico, corporal y digital).<br />Utilizan herramientas digitales sencillas como tabletas para fotografiar, grabar sonidos o registrar experiencias.<br />Participan en actividades cooperativas que fomentan la comunicación y el aprendizaje compartido.<br />El proyecto finaliza con la creación de un mural digital del otoño, que recoge evidencias del aprendizaje del alumnado en distintos formatos (imágenes, audios y producciones artísticas).</p>\n<p><br />JUSTIFICACIÓN DIDÁCTICA (BASADA EN LA RUTINA DE PENSAMIENTO 1.1)</p>\n<p>La presente situación de aprendizaje se fundamenta en el análisis previo realizado mediante la rutina de pensamiento de la tarea 1.1, así como en la reflexión sobre una experiencia docente previa relacionada con la implementación de actividades mediadas por herramientas digitales en el aula de Educación Infantil.</p>\n<p>Tras analizar dicha experiencia, se considera que la actuación docente fue adecuada en cuanto a la intención pedagógica y la capacidad de adaptación en el momento, especialmente teniendo en cuenta el contexto en el que se desarrolló: incorporación reciente al cuerpo docente, ejercicio como maestra interina en un centro nuevo y actuación en un grupo no tutorizado previamente. Esta situación implicó una mayor complejidad organizativa y la necesidad de improvisación ante imprevistos.</p>\n<p>En este sentido, aunque se intentó mantener la dinámica de la sesión y resolver las incidencias técnicas surgidas, se reconoce que la falta de previsión de posibles dificultades limitó la continuidad del proceso de enseñanza-aprendizaje. Esta experiencia permitió evidenciar la importancia de una planificación más detallada, especialmente en lo referente al uso de recursos digitales en Educación Infantil, donde la gestión del tiempo y la atención del alumnado son factores clave.</p>\n<p>No obstante, también se valora positivamente la capacidad de respuesta en la situación, ya que fue posible reconducir la actividad sin perder completamente la motivación e interés del alumnado, manteniendo una intervención docente coherente con el contexto.</p>\n<p>A partir de esta reflexión, se concluye la necesidad de anticipar posibles incidencias técnicas y organizativas, así como de diseñar propuestas más flexibles e inclusivas, que reduzcan tiempos de espera y favorezcan la participación activa de todo el grupo. Asimismo, se identifica la conveniencia de combinar recursos digitales con actividades manipulativas o alternativas que garanticen la continuidad del aprendizaje en caso de dificultades técnicas.</p>\n<p>En consecuencia, esta situación de aprendizaje integra el uso de herramientas digitales de forma planificada, funcional y adaptada a la etapa, asegurando su valor pedagógico sin depender exclusivamente de ellas. Se mantiene su utilización por su alto potencial motivador y su capacidad para favorecer la expresión multimodal del alumnado, incorporando al mismo tiempo estrategias de gestión del aula que permitan una mejor organización del proceso educativo.</p>\n<p>Finalmente, esta experiencia ha contribuido al desarrollo de una práctica docente más reflexiva, flexible y consciente de la importancia de la planificación anticipada, la adaptación al contexto real del aula y la atención a la diversidad, elementos fundamentales para garantizar una enseñanza de calidad en la etapa de Educación Infantil.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778102484850-pfvp6utcs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778102484850-pfvp6utcs</odePageId>
+      <odeBlockId>block-1778102762417-c8nt8tkmk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778102484850-pfvp6utcs</odePageId>
+          <odeBlockId>block-1778102762417-c8nt8tkmk</odeBlockId>
+          <odeIdeviceId>idevice-1778102762409-92q8zg9kw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Contenido sencillo para alumnado:</p>
+<p>Observamos el otoño<br />Aprendemos colores y cambios<br />Usamos tablets<br />Trabajamos en equipo<br />0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778102762409-92q8zg9kw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Contenido sencillo para alumnado:</p>\n<p>Observamos el otoño<br />Aprendemos colores y cambios<br />Usamos tablets<br />Trabajamos en equipo<br />0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778102793484-gh9pthbk4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778102793484-gh9pthbk4</odePageId>
+      <odeBlockId>block-1778102915694-l9j9wt7tn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778102793484-gh9pthbk4</odePageId>
+          <odeBlockId>block-1778102915694-l9j9wt7tn</odeBlockId>
+          <odeIdeviceId>idevice-1778102915688-qhfv6e9yp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El objetivo principal es que el alumnado recopile y exprese de forma visual y sencilla los aprendizajes adquiridos durante el proyecto del otoño. Para ello, se utilizará la herramienta digital Canva, que permitirá crear un mural digital con imágenes, dibujos y elementos visuales elaborados por el propio alumnado.</p>
+<p>A través de esta herramienta, el alumnado podrá participar en la construcción de un producto final común, favoreciendo la expresión, la creatividad y la comunicación de lo aprendido de una manera accesible y motivadora.</p>
+<p>Justificación:</p>
+<p>Versatilidad y funcionalidad:<br />Canva permite crear composiciones visuales de forma muy sencilla, integrando imágenes, dibujos y elementos gráficos. En Educación Infantil, donde el lenguaje visual es prioritario, esta herramienta facilita que el alumnado exprese sus ideas sin necesidad de un alto dominio de la lectoescritura. Además, permite recoger diferentes evidencias del aprendizaje (fotografías, producciones artísticas, etc.) en un único soporte.</p>
+<p>Contexto y disponibilidad en el centro:<br />Se trata de una herramienta online gratuita que puede utilizarse desde distintos dispositivos (ordenador o tablet), lo que facilita su integración en el aula. Además, no requiere una instalación compleja, por lo que se adapta fácilmente a la realidad de la mayoría de centros educativos.</p>
+<p>Accesibilidad:<br />El docente puede guiar el uso de la herramienta proyectándola en la pizarra digital o utilizándola en pequeños grupos. El alumnado participa de forma guiada, lo que permite adaptar la actividad a sus capacidades y garantizar la inclusión de todo el grupo.</p>
+<p>Integración en el proyecto:<br />El mural digital se utilizará como producto final del proyecto del otoño, recogiendo las experiencias vividas: fotografías del entorno, dibujos realizados por el alumnado y pequeñas descripciones orales. De este modo, la herramienta se integra de forma coherente en la situación de aprendizaje y no como un elemento aislado.</p>
+<p>Edad y características del alumnado de Educación Infantil:<br />El alumnado de 5 años presenta un pensamiento fundamentalmente visual y necesita actividades manipulativas y significativas. Canva permite trabajar desde lo visual, facilitando la participación incluso sin competencias lectoras consolidadas.</p>
+<p>Competencia digital:<br />El uso de esta herramienta favorece una primera toma de contacto con el entorno digital de forma guiada, segura y funcional. El alumnado aprende que la tecnología puede utilizarse para crear y comunicar, no solo para consumir contenidos.</p>
+<p>Resolución de incertidumbre:<br />El uso de una herramienta estructurada como Canva, junto con la guía del docente, permite organizar el proceso de creación del producto final. Además, se pueden prever alternativas (dibujos en papel, trabajo manipulativo) en caso de dificultades técnicas, asegurando la continuidad del aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778102915688-qhfv6e9yp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El objetivo principal es que el alumnado recopile y exprese de forma visual y sencilla los aprendizajes adquiridos durante el proyecto del otoño. Para ello, se utilizará la herramienta digital Canva, que permitirá crear un mural digital con imágenes, dibujos y elementos visuales elaborados por el propio alumnado.</p>\n<p>A través de esta herramienta, el alumnado podrá participar en la construcción de un producto final común, favoreciendo la expresión, la creatividad y la comunicación de lo aprendido de una manera accesible y motivadora.</p>\n<p>Justificación:</p>\n<p>Versatilidad y funcionalidad:<br />Canva permite crear composiciones visuales de forma muy sencilla, integrando imágenes, dibujos y elementos gráficos. En Educación Infantil, donde el lenguaje visual es prioritario, esta herramienta facilita que el alumnado exprese sus ideas sin necesidad de un alto dominio de la lectoescritura. Además, permite recoger diferentes evidencias del aprendizaje (fotografías, producciones artísticas, etc.) en un único soporte.</p>\n<p>Contexto y disponibilidad en el centro:<br />Se trata de una herramienta online gratuita que puede utilizarse desde distintos dispositivos (ordenador o tablet), lo que facilita su integración en el aula. Además, no requiere una instalación compleja, por lo que se adapta fácilmente a la realidad de la mayoría de centros educativos.</p>\n<p>Accesibilidad:<br />El docente puede guiar el uso de la herramienta proyectándola en la pizarra digital o utilizándola en pequeños grupos. El alumnado participa de forma guiada, lo que permite adaptar la actividad a sus capacidades y garantizar la inclusión de todo el grupo.</p>\n<p>Integración en el proyecto:<br />El mural digital se utilizará como producto final del proyecto del otoño, recogiendo las experiencias vividas: fotografías del entorno, dibujos realizados por el alumnado y pequeñas descripciones orales. De este modo, la herramienta se integra de forma coherente en la situación de aprendizaje y no como un elemento aislado.</p>\n<p>Edad y características del alumnado de Educación Infantil:<br />El alumnado de 5 años presenta un pensamiento fundamentalmente visual y necesita actividades manipulativas y significativas. Canva permite trabajar desde lo visual, facilitando la participación incluso sin competencias lectoras consolidadas.</p>\n<p>Competencia digital:<br />El uso de esta herramienta favorece una primera toma de contacto con el entorno digital de forma guiada, segura y funcional. El alumnado aprende que la tecnología puede utilizarse para crear y comunicar, no solo para consumir contenidos.</p>\n<p>Resolución de incertidumbre:<br />El uso de una herramienta estructurada como Canva, junto con la guía del docente, permite organizar el proceso de creación del producto final. Además, se pueden prever alternativas (dibujos en papel, trabajo manipulativo) en caso de dificultades técnicas, asegurando la continuidad del aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103033788-x71lixucd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad digital</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103033788-x71lixucd</odePageId>
+      <odeBlockId>block-1778103350615-3qkwx7493</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103033788-x71lixucd</odePageId>
+          <odeBlockId>block-1778103350615-3qkwx7493</odeBlockId>
+          <odeIdeviceId>idevice-1778103350611-riw3d3t3z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Seguridad Ana Laura.jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103350611-riw3d3t3z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Seguridad Ana Laura.jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103397880-k8773tvk0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para aprender</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para aprender</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103397880-k8773tvk0</odePageId>
+      <odeBlockId>block-1778103511930-u0udfb63q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103397880-k8773tvk0</odePageId>
+          <odeBlockId>block-1778103511930-u0udfb63q</odeBlockId>
+          <odeIdeviceId>idevice-1778103511922-f1czb4sia</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí puedes ver vídeos, canciones y actividades del otoño</p>
+<p><a href="https://padlet.com/analauramediavillacerezo/descubrimos-el-otono-l8fpsxop6hlc9vne" title="">https://padlet.com/analauramediavillacerezo/descubrimos-el-otono-l8fpsxop6hlc9vne</a></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103511922-f1czb4sia","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí puedes ver vídeos, canciones y actividades del otoño</p>\n<p><a href=\"https://padlet.com/analauramediavillacerezo/descubrimos-el-otono-l8fpsxop6hlc9vne\" title=\"\">https://padlet.com/analauramediavillacerezo/descubrimos-el-otono-l8fpsxop6hlc9vne</a></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103589437-2ygz9j52m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para docentes</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para docentes</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103589437-2ygz9j52m</odePageId>
+      <odeBlockId>block-1778103591552-5lg8dihly</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103589437-2ygz9j52m</odePageId>
+          <odeBlockId>block-1778103591552-5lg8dihly</odeBlockId>
+          <odeIdeviceId>idevice-1778103591549-76nhhq7i4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recopilación de herramientas y recursos para el profesorado:</p>
+<p></p>
+<p><a href="https://wakelet.com/wake/Cn-PqQagraXSZXvl3MF6M" title="">https://wakelet.com/wake/Cn-PqQagraXSZXvl3MF6M</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103591549-76nhhq7i4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recopilación de herramientas y recursos para el profesorado:</p>\n<p></p>\n<p><a href=\"https://wakelet.com/wake/Cn-PqQagraXSZXvl3MF6M\" title=\"\">https://wakelet.com/wake/Cn-PqQagraXSZXvl3MF6M</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103679117-3t0hrnw5x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro plan de trabajo</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro plan de trabajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103679117-3t0hrnw5x</odePageId>
+      <odeBlockId>block-1778103692236-7h7glg2c1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103679117-3t0hrnw5x</odePageId>
+          <odeBlockId>block-1778103692236-7h7glg2c1</odeBlockId>
+          <odeIdeviceId>idevice-1778103692232-nbr0jh6xu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Cartel Póster Proceso Creativo Scrapbook Marrón y Blanco.png" width="1366" height="1932" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103692232-nbr0jh6xu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Cartel Póster Proceso Creativo Scrapbook Marrón y Blanco.png\" width=\"1366\" height=\"1932\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103733175-r31qaldig</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades del proyecto</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103733175-r31qaldig</odePageId>
+      <odeBlockId>block-1778103750867-1fgdpfplf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103733175-r31qaldig</odePageId>
+          <odeBlockId>block-1778103750867-1fgdpfplf</odeBlockId>
+          <odeIdeviceId>idevice-1778103750865-c7793hlp5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/tabla1.jpg" width="942" height="813" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103750865-c7793hlp5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/tabla1.jpg\" width=\"942\" height=\"813\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778103778641-a2wyt9ozk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778103778641-a2wyt9ozk</odePageId>
+      <odeBlockId>block-1778103780236-ph0dx8qqb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778103778641-a2wyt9ozk</odePageId>
+          <odeBlockId>block-1778103780236-ph0dx8qqb</odeBlockId>
+          <odeIdeviceId>idevice-1778103780234-bg0zseq71</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Lista de cotejo</p>
+<p><img src="{{context_path}}/content/resources/lista cotejo.jpg" width="392" height="226" alt="" /></p>
+<p>Rúbrica</p>
+<p><img src="{{context_path}}/content/resources/rubrica.jpg" width="591" height="285" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778103780234-bg0zseq71","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lista de cotejo</p>\n<p><img src=\"{{context_path}}/content/resources/lista cotejo.jpg\" width=\"392\" height=\"226\" alt=\"\" /></p>\n<p>Rúbrica</p>\n<p><img src=\"{{context_path}}/content/resources/rubrica.jpg\" width=\"591\" height=\"285\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778104322029-2bsqbns63</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778104322029-2bsqbns63</odePageId>
+      <odeBlockId>block-1778104323849-r1s5i3a9w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778104322029-2bsqbns63</odePageId>
+          <odeBlockId>block-1778104323849-r1s5i3a9w</odeBlockId>
+          <odeIdeviceId>idevice-1778104323848-s4q42gwai</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente documento se relacionan las tareas del proyecto con los criterios de evaluación:<br /><br />https://docs.google.com/document/d/169aZGrgcTOIneQ0hfchyQAq4iZDlvCStf_HiZCzmbMY/edit?usp=sharing<br /></p>
+<p></p>
+<p>🧭 1. CONTEXTUALIZACIÓN<br />Esta situación de aprendizaje está dirigida al alumnado de Educación Infantil, concretamente al nivel de 5 años.</p>
+<p>Se desarrolla en un contexto educativo ordinario, donde se busca favorecer un aprendizaje significativo a través de la exploración del entorno cercano, partiendo de los intereses del alumnado.</p>
+<p>El proyecto se centra en el otoño como eje motivador, permitiendo trabajar de forma globalizada los contenidos del currículo mediante experiencias activas, manipulativas y digitales.</p>
+<p> <br />🎯 2. OBJETIVOS DIDÁCTICOS<br />Observar y reconocer los cambios en el entorno natural durante el otoño.<br />Desarrollar habilidades de expresión oral, artística y corporal.<br />Iniciarse en el uso de herramientas digitales de forma guiada y segura.<br />Fomentar la curiosidad, la exploración y el aprendizaje activo.<br />Participar en actividades cooperativas respetando a los demás.<br /> <br />🧩 3. METODOLOGÍA<br />Se emplea una metodología activa, globalizada y centrada en el alumnado, basada en:</p>
+<p>Aprendizaje por proyectos.<br />Exploración del entorno.<br />Juego como herramienta principal de aprendizaje.<br />Uso funcional de las tecnologías digitales.<br />El docente actúa como guía y acompañante, facilitando experiencias de aprendizaje significativas y adaptadas al nivel del alumnado.</p>
+<p> <br />🧠 4. ATENCIÓN A LA DIVERSIDAD (DUA)<br />La propuesta se diseña siguiendo los principios del Diseño Universal para el Aprendizaje (DUA):</p>
+<p>Múltiples formas de representación:</p>
+<p>Imágenes, vídeos, objetos reales<br />Explicaciones orales<br />Múltiples formas de acción y expresión:</p>
+<p>Dibujo<br />Expresión oral<br />Movimiento<br />Uso de herramientas digitales<br />Múltiples formas de implicación:</p>
+<p>Actividades motivadoras<br />Elección de materiales<br />Trabajo cooperativo<br />Se adaptarán las actividades según las necesidades del alumnado, respetando ritmos de aprendizaje y ofreciendo apoyo individualizado cuando sea necesario.</p>
+<p> <br />📊 5. RELACIÓN ENTRE TAREAS Y CRITERIOS DE EVALUACIÓN<br />Tarea<br />Criterio de evaluación<br />Observación del entorno<br />Identifica cambios en el entorno natural<br />Exploración en el patio<br />Participa en actividades de exploración<br />Clasificación de elementos<br />Establece relaciones entre objetos<br />Expresión oral y artística<br />Expresa ideas y experiencias<br />Uso de recursos digitales<br />Comprende mensajes en diferentes formatos<br />Creación del mural<br />Participa en producciones colectivas<br /> <br />🧪 6. EVALUACIÓN<br />La evaluación será continua, formativa y basada en la observación.</p>
+<p>Instrumentos utilizados:</p>
+<p>Lista de cotejo (observación directa)<br />Rúbrica del producto final<br />Se valorará:</p>
+<p>Participación<br />Interés<br />Expresión<br />Uso de herramientas digitales<br />Trabajo en grupo<br />La evaluación permitirá ajustar la práctica docente y ofrecer retroalimentación al alumnado.</p>
+<p> <br />💻 7. INTEGRACIÓN DE LA COMPETENCIA DIGITAL<br />El alumnado se iniciará en el uso de herramientas digitales como:</p>
+<p>Tablet (fotos y audio)<br />Padlet (visualización de contenidos)<br />Canva (producto final)<br />Se trabajará de forma guiada, fomentando un uso responsable y seguro de la tecnología.</p>
+<p> <br />🏫 8. ORGANIZACIÓN DEL AULA<br />Espacios:</p>
+<p>Aula<br />Patio<br />Agrupamientos:</p>
+<p>Gran grupo<br />Pequeños grupos<br />Trabajo individual<br />Recursos:</p>
+<p>Material natural (hojas, frutos)<br />Dispositivos digitales<br />Recursos visuales<br /> <br />💬 9. RECOMENDACIONES PARA SU APLICACIÓN<br />Adaptar las actividades al contexto del centro.<br />Priorizar el aprendizaje experiencial.<br />Utilizar las herramientas digitales como apoyo, no como fin.<br />Favorecer la participación activa de todo el alumnado.<br />Mantener flexibilidad ante posibles imprevistos.<br /> <br />🌟 10. CONCLUSIÓN<br />Esta situación de aprendizaje permite desarrollar un enfoque educativo activo, inclusivo y competencial, en el que el alumnado aprende a través de la exploración del entorno y el uso significativo de las tecnologías digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778104323848-s4q42gwai","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente documento se relacionan las tareas del proyecto con los criterios de evaluación:<br /><br />https://docs.google.com/document/d/169aZGrgcTOIneQ0hfchyQAq4iZDlvCStf_HiZCzmbMY/edit?usp=sharing<br /></p>\n<p></p>\n<p>🧭 1. CONTEXTUALIZACIÓN<br />Esta situación de aprendizaje está dirigida al alumnado de Educación Infantil, concretamente al nivel de 5 años.</p>\n<p>Se desarrolla en un contexto educativo ordinario, donde se busca favorecer un aprendizaje significativo a través de la exploración del entorno cercano, partiendo de los intereses del alumnado.</p>\n<p>El proyecto se centra en el otoño como eje motivador, permitiendo trabajar de forma globalizada los contenidos del currículo mediante experiencias activas, manipulativas y digitales.</p>\n<p> <br />🎯 2. OBJETIVOS DIDÁCTICOS<br />Observar y reconocer los cambios en el entorno natural durante el otoño.<br />Desarrollar habilidades de expresión oral, artística y corporal.<br />Iniciarse en el uso de herramientas digitales de forma guiada y segura.<br />Fomentar la curiosidad, la exploración y el aprendizaje activo.<br />Participar en actividades cooperativas respetando a los demás.<br /> <br />🧩 3. METODOLOGÍA<br />Se emplea una metodología activa, globalizada y centrada en el alumnado, basada en:</p>\n<p>Aprendizaje por proyectos.<br />Exploración del entorno.<br />Juego como herramienta principal de aprendizaje.<br />Uso funcional de las tecnologías digitales.<br />El docente actúa como guía y acompañante, facilitando experiencias de aprendizaje significativas y adaptadas al nivel del alumnado.</p>\n<p> <br />🧠 4. ATENCIÓN A LA DIVERSIDAD (DUA)<br />La propuesta se diseña siguiendo los principios del Diseño Universal para el Aprendizaje (DUA):</p>\n<p>Múltiples formas de representación:</p>\n<p>Imágenes, vídeos, objetos reales<br />Explicaciones orales<br />Múltiples formas de acción y expresión:</p>\n<p>Dibujo<br />Expresión oral<br />Movimiento<br />Uso de herramientas digitales<br />Múltiples formas de implicación:</p>\n<p>Actividades motivadoras<br />Elección de materiales<br />Trabajo cooperativo<br />Se adaptarán las actividades según las necesidades del alumnado, respetando ritmos de aprendizaje y ofreciendo apoyo individualizado cuando sea necesario.</p>\n<p> <br />📊 5. RELACIÓN ENTRE TAREAS Y CRITERIOS DE EVALUACIÓN<br />Tarea<br />Criterio de evaluación<br />Observación del entorno<br />Identifica cambios en el entorno natural<br />Exploración en el patio<br />Participa en actividades de exploración<br />Clasificación de elementos<br />Establece relaciones entre objetos<br />Expresión oral y artística<br />Expresa ideas y experiencias<br />Uso de recursos digitales<br />Comprende mensajes en diferentes formatos<br />Creación del mural<br />Participa en producciones colectivas<br /> <br />🧪 6. EVALUACIÓN<br />La evaluación será continua, formativa y basada en la observación.</p>\n<p>Instrumentos utilizados:</p>\n<p>Lista de cotejo (observación directa)<br />Rúbrica del producto final<br />Se valorará:</p>\n<p>Participación<br />Interés<br />Expresión<br />Uso de herramientas digitales<br />Trabajo en grupo<br />La evaluación permitirá ajustar la práctica docente y ofrecer retroalimentación al alumnado.</p>\n<p> <br />💻 7. INTEGRACIÓN DE LA COMPETENCIA DIGITAL<br />El alumnado se iniciará en el uso de herramientas digitales como:</p>\n<p>Tablet (fotos y audio)<br />Padlet (visualización de contenidos)<br />Canva (producto final)<br />Se trabajará de forma guiada, fomentando un uso responsable y seguro de la tecnología.</p>\n<p> <br />🏫 8. ORGANIZACIÓN DEL AULA<br />Espacios:</p>\n<p>Aula<br />Patio<br />Agrupamientos:</p>\n<p>Gran grupo<br />Pequeños grupos<br />Trabajo individual<br />Recursos:</p>\n<p>Material natural (hojas, frutos)<br />Dispositivos digitales<br />Recursos visuales<br /> <br />💬 9. RECOMENDACIONES PARA SU APLICACIÓN<br />Adaptar las actividades al contexto del centro.<br />Priorizar el aprendizaje experiencial.<br />Utilizar las herramientas digitales como apoyo, no como fin.<br />Favorecer la participación activa de todo el alumnado.<br />Mantener flexibilidad ante posibles imprevistos.<br /> <br />🌟 10. CONCLUSIÓN<br />Esta situación de aprendizaje permite desarrollar un enfoque educativo activo, inclusivo y competencial, en el que el alumnado aprende a través de la exploración del entorno y el uso significativo de las tecnologías digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778104374286-msym3fmfu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778104374286-msym3fmfu</odePageId>
+      <odeBlockId>block-1778104375732-6a861h54o</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778104374286-msym3fmfu</odePageId>
+          <odeBlockId>block-1778104375732-6a861h54o</odeBlockId>
+          <odeIdeviceId>idevice-1778104375731-09hv49t2c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Ana Laura Mediavilla Cerezo<br />Licencia: CC BY-SA <br />Recursos usados: Canva, vídeos, Wakelet...</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778104375731-09hv49t2c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Ana Laura Mediavilla Cerezo<br />Licencia: CC BY-SA <br />Recursos usados: Canva, vídeos, Wakelet...</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778104374286-msym3fmfu</odePageId>
+      <odeBlockId>block-1778278673124-ivcv7ehfl</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778104374286-msym3fmfu</odePageId>
+          <odeBlockId>block-1778278673124-ivcv7ehfl</odeBlockId>
+          <odeIdeviceId>idevice-1778278673122-bx9qfo6ee</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">El otoño</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El centro de interés es el otoño como estación del año, centrado en los cambios que se producen en la naturaleza del entorno cercano del alumnado.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ana Laura Mediavilla</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
